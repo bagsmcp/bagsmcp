@@ -1,0 +1,6 @@
+The tool API signature is:
+server.tool(name: string, description: string, schema: ZodRawShape, handler: function)
+
+Not: server.tool(name, {description}, {input: schema}, handler)
+
+Fix all remaining tool files.
